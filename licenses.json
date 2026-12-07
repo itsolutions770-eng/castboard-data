@@ -75,13 +75,16 @@
     "created_date": "11/25/2026",
     "expires_at": "11/25/2027",
     "approved_device_ids": [
-      "542148DC"
+      "542148DC",
+      "4036EB9D"
     ],
     "device_android_ids": {
-      "542148DC": "762a52da86af247c"
+      "542148DC": "762a52da86af247c",
+      "4036EB9D": "6301913da2bf83f1"
     },
     "device_station_names": {
-      "542148DC": "BAR 1 DDVBG PIN 48D5"
+      "542148DC": "DDVENICE BAR1 PIN 48D5",
+      "4036EB9D": "BAR2 DDVBG PIN KB5A"
     }
   }
 ]
