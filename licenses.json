@@ -95,13 +95,16 @@
     "created_date": "12/16/2026",
     "expires_at": "12/16/2027",
     "approved_device_ids": [
-      "E9043FB9"
+      "E9043FB9",
+      "54F38EA8"
     ],
     "device_android_ids": {
-      "E9043FB9": "12741f79ba621e30"
+      "E9043FB9": "12741f79ba621e30",
+      "54F38EA8": "753a6f8f66534474"
     },
     "device_station_names": {
-      "E9043FB9": "DD ST ARMAND - DDLBBAR13FB9"
+      "E9043FB9": "DDLBBAR1",
+      "54F38EA8": "DDLBBAR2"
     }
   }
 ]
