@@ -14,7 +14,9 @@
         "blink": true,
         "transition": "spin",
         "repeat_interval_minutes": 15,
-        "repeat_until": "23:30"
+        "repeat_until": "23:30",
+        "display": "both",
+        "image": "a261224224117-2044d5.jpg"
     },
     {
         "id": "7cfcc637",
