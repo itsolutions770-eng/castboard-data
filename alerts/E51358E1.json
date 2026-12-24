@@ -67,6 +67,8 @@
         "blink": true,
         "transition": "spin",
         "repeat_interval_minutes": 15,
-        "repeat_until": "23:30"
+        "repeat_until": "23:30",
+        "display": "both",
+        "image": "a261224224146-8d1551.jpg"
     }
 ]
