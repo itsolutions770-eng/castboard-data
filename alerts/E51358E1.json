@@ -56,7 +56,7 @@
     },
     {
         "id": "f644141f",
-        "message": "LIVE MUSIC !! ALIE GRIPPA WILL ROCK THE HOUSE -SATURDAY DEC 12TH  AT 5:30PM !!",
+        "message": "LIVE MUSIC !! TONY LEODORA WILL ROCK THE HOUSE -SATURDAY JAN12TH  AT 5:30PM !!",
         "time": "12:10",
         "recurrence": "daily",
         "enabled": true,
@@ -69,6 +69,8 @@
         "blink": true,
         "transition": "spin",
         "repeat_interval_minutes": 15,
-        "repeat_until": "23:30"
+        "repeat_until": "23:30",
+        "display": "both",
+        "image": "a261225034603-add508.jpg"
     }
 ]
