@@ -10,7 +10,7 @@
         "background_opacity": 95,
         "text_color": "#FFFFFF",
         "text_size_sp": 32,
-        "box_size": "medium",
+        "box_size": "large",
         "blink": true,
         "transition": "spin",
         "repeat_interval_minutes": 15,
